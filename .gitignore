@@ -1,0 +1,18 @@
+# 编译产物
+tx_test
+rx_mon
+*.o
+*.a
+*.so
+*.out
+
+# 测试临时文件（make test 会生成 .once.txt）
+.once.txt
+*.bin
+
+# 编辑器 / 系统
+*.swp
+*~
+.vscode/
+.idea/
+.DS_Store
